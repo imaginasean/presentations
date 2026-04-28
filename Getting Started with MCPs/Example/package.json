@@ -1,0 +1,20 @@
+{
+  "name": "simple-calculator-mcp",
+  "version": "1.0.0",
+  "description": "A tiny MCP Streamable HTTP calculator server without an MCP framework.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "npm run build && npm run start",
+    "check": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
