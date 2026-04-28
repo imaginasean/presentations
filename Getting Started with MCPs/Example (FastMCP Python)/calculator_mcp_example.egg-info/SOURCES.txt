@@ -1,0 +1,9 @@
+README.md
+calculator_server.py
+pyproject.toml
+calculator_mcp_example.egg-info/PKG-INFO
+calculator_mcp_example.egg-info/SOURCES.txt
+calculator_mcp_example.egg-info/dependency_links.txt
+calculator_mcp_example.egg-info/entry_points.txt
+calculator_mcp_example.egg-info/requires.txt
+calculator_mcp_example.egg-info/top_level.txt

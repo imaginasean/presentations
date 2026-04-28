@@ -1,0 +1,19 @@
+[project]
+name = "calculator-mcp-example"
+version = "0.1.0"
+description = "A tiny FastMCP calculator server exposed over Streamable HTTP."
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+calculator-mcp = "calculator_server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["calculator_server"]
